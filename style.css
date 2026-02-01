@@ -1,0 +1,101 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+
+  /* 🎨 GRADIENTE GLOBAL */
+  background: #ff512f;
+  background: -webkit-linear-gradient(to right, #ff512f, #dd2476);
+  background: linear-gradient(to right, #ff512f, #dd2476);
+
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.container {
+  text-align: center;
+  padding: 20px;
+  max-width: 420px;
+  width: 100%;
+  animation: fadeIn 1.2s ease;
+}
+
+h1 {
+  font-size: clamp(22px, 5vw, 30px);
+  margin-bottom: 20px;
+}
+
+h1 span {
+  color: #ffe4ec;
+}
+
+.gif-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+.gif-container img {
+  width: 220px;
+  max-width: 80%;
+  border-radius: 20px;
+  animation: float 3s ease-in-out infinite;
+}
+
+.buttons {
+  position: relative;
+  height: 80px;
+}
+
+button {
+  padding: 12px 22px;
+  font-size: 16px;
+  border-radius: 14px;
+  border: none;
+  cursor: pointer;
+  position: absolute;
+  transition: transform 0.35s ease, box-shadow 0.25s ease, opacity 0.3s ease;
+}
+
+button:hover {
+  box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+}
+
+/* BOTÓN SÍ */
+#yes {
+  background: #22c55e;
+  color: white;
+  left: 50%;
+  transform: translateX(-110%);
+}
+
+/* BOTÓN NO (nuevo color que pega con rosa) */
+#no {
+  background: #9f1239; /* rosa oscuro elegante */
+  color: #ffe4ec;
+  left: 50%;
+  transform: translateX(10%);
+}
+
+/* Animaciones */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
